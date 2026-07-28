@@ -32,6 +32,13 @@ if answer==62:
   score=score+1
 else:
   print("incorrect answer")
+    
+print("question 4: what is 4*8 ")
+if answer==32:
+    print("correct answer")
+    score=score+1
+else:
+    print("incorrect answer")
 
 print(f"Quize finished!, {name}")
 
