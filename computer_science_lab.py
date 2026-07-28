@@ -41,15 +41,17 @@ else:
     print("incorrect answer")
 
 print(f"Quize finished!, {name}")
-
-if score==3:
-  print(f"Your Final Score is: {score}out of 3")
+if score==4:
+  print(f"Your Final Score is: {score}out of 4")
   print("Excellent! You got all the answers correct!")
+elif score==3:
+  print(f"Your Final Score is: {score}out of 4")
+  print("Amazing!")
 elif score == 2:
-  print(f"Your Final Score is: {score}out of 3")
+  print(f"Your Final Score is: {score}out of 4")
   print("good job!")
 elif score == 1:
-  print(f"Your Final Score is: {score}out of 3")
+  print(f"Your Final Score is: {score}out of 4")
   print("good effort")
 else:
   print("Better luck next time!")
